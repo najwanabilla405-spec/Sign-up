@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Masuk Akun</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        background: url("img/download.jpg") center/cover no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card {
+        background: white;
+        width: 380px;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+
+      .card h2 {
+        text-align: center;
+        color: #b30000;
+        margin-bottom: 25px;
+      }
+
+      label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1.5px solid #b30000;
+        border-radius: 6px;
+        outline: none;
+      }
+
+      button.login {
+        width: 100%;
+        padding: 12px;
+        background: #b30000;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 5px;
+      }
+
+      .register {
+        text-align: center;
+        font-size: 14px;
+        margin: 15px 0;
+      }
+
+      .register a {
+        color: #0066ff;
+        text-decoration: none;
+      }
+
+      .social {
+        display: flex;
+        gap: 10px;
+      }
+
+      .social button {
+        flex: 1;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        font-size: 13px;
+        background: #f2f2f2;
+      }
+
+      .social img {
+        width: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>Masuk Akun</h2>
+
+      <form>
+        <label>Email</label>
+        <input type="email" placeholder="@gmail.com" />
+
+        <label>Password</label>
+        <input type="password" placeholder="********" />
+
+        <button class="login" type="submit">Login</button>
+
+        <div class="register">
+          Belum punya akun? <a href="index.html">Daftar</a>
+        </div>
+
+        <div class="social">
+          <button type="button">
+            <img src="https://img.icons8.com/color/48/google-logo.png" />
+            login with google
+          </button>
+
+          <button type="button">
+            <img src="https://img.icons8.com/ios-filled/50/mac-os.png" />
+            login with apple
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
